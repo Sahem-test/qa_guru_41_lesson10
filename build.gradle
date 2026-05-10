@@ -24,21 +24,6 @@ tasks.withType(JavaCompile) {
     options.encoding = 'UTF-8'
 }
 
-/*test {
-    useJUnitPlatform {
-        systemProperties(System.getProperties())
-    }
-
-
-    systemProperty "file.encoding", "UTF-8"
-
-    testLogging {
-        lifecycle {
-            events "started", "passed", "skipped", "failed", "standard_error", "standard_out"
-            exceptionFormat "short"
-        }
-    }
-}*/
 tasks.withType(Test) {
     useJUnitPlatform()
 
